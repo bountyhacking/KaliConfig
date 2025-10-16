@@ -11,7 +11,7 @@ sudo apt update && sudo apt upgrade -y
 2. Clone the repository and navigate to it.
 
 ```shell
-git clone https://github.com/bountyhacking/bounty-bspwm.git
+git clone https://github.com/bountyhacking/KaliConfig.git
 cd bounty-bspwm
 ```
 
